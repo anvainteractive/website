@@ -13,7 +13,7 @@ const CONFIG = {
     discordSupport: "https://discord.gg/n63znfG5Sd"
   },
 
-  statusUpdated: "December 13, 2026",
+  statusUpdated: "December 14, 2026",
 
   status: [
     { name: "ANVA Kaivara", note: "Island retreat - currently being built", status: "development" },
