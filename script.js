@@ -51,7 +51,7 @@ const CONFIG = {
       name: "Silverpine Peak Resort",
       place: "Mountain region",
       icon: "i-snow",
-      status: "development",
+      status: "operational",
       art: "silverpine",
       short: "A winter resort high in the mountains, with snow-covered pines and warm lodge interiors.",
       text: "Silverpine Peak is our winter resort in the mountains. Snow, pine forests and crisp air outside, a warm and calm lodge inside. The main house is currently getting its big update, together with improved systems.",
