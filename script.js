@@ -19,8 +19,8 @@ const CONFIG = {
     { name: "ANVA Kaivara", note: "Island retreat - currently being built", status: "development" },
     { name: "Silverpine Peak Resort", note: "Mountain winter resort - main house update in progress", status: "development" },
     { name: "ANVA Main Discord", note: "Community, announcements and sneak peeks", status: "operational" },
-    { name: "ANVA Support Server", note: "Tickets and help from our team", status: "operational" },
-    { name: "Website", note: "This website", status: "operational" }
+    { name: "ANVA DM for Support Bot", note: "Tickets and help from our team", status: "operational" },
+    { name: "ANVA Operations Bot", note: "Shift hosting and Server Managemnt", status: "operational" }
   ],
 
   /* Opening hours, German time (Europe/Berlin). 0 = Sunday ... 6 = Saturday */
