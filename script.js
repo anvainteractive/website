@@ -17,7 +17,7 @@ const CONFIG = {
 
   status: [
     { name: "ANVA Kaivara", note: "Island retreat - currently being built", status: "development" },
-    { name: "Silverpine Peak Resort", note: "Mountain winter resort - main house update in progress", status: "development" },
+    { name: "Silverpine Peak Resort", note: "Mountain winter resort - main house update in progress", status: "operational" },
     { name: "ANVA Main Discord", note: "Community, announcements and sneak peeks", status: "operational" },
     { name: "ANVA DM for Support Bot", note: "Tickets and help from our team", status: "operational" },
     { name: "ANVA Operations Bot", note: "Shift hosting and Server Managemnt", status: "operational" }
